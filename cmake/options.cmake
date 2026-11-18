@@ -95,7 +95,7 @@ foreach(t ${RETDEC_ENABLE})
 	set_if_equal(${t} "pdbparser" RETDEC_ENABLE_PDBPARSER)
 	set_if_equal(${t} "pelib" RETDEC_ENABLE_PELIB)
 	set_if_equal(${t} "retdec" RETDEC_ENABLE_RETDEC)
-	set_if_equal(${t} "retde-decompiler" RETDEC_ENABLE_RETDEC_DECOMPILER)
+	set_if_equal(${t} "retdec-decompiler" RETDEC_ENABLE_RETDEC_DECOMPILER)
 	set_if_equal(${t} "retdectool" RETDEC_ENABLE_RETDECTOOL)
 	set_if_equal(${t} "rtti-finder" RETDEC_ENABLE_RTTI_FINDER)
 	set_if_equal(${t} "serdes" RETDEC_ENABLE_SERDES)
@@ -221,6 +221,7 @@ set_if_at_least_one_set(RETDEC_ENABLE_STACOFINTOOL
 		RETDEC_ENABLE_ALL)
 
 set_if_at_least_one_set(RETDEC_ENABLE_UNPACKERTOOL
+		RETDEC_ENABLE_RETDEC_DECOMPILER
 		RETDEC_ENABLE_ALL)
 
 # Libraries - order matters.
@@ -231,10 +232,12 @@ set_if_at_least_one_set(RETDEC_ENABLE_RETDEC
 
 set_if_at_least_one_set(RETDEC_ENABLE_MACHO_EXTRACTOR
 		RETDEC_ENABLE_ALL
+		RETDEC_ENABLE_RETDEC_DECOMPILER
 		RETDEC_ENABLE_MACHO_EXTRACTORTOOL)
 
 set_if_at_least_one_set(RETDEC_ENABLE_AR_EXTRACTOR
 		RETDEC_ENABLE_ALL
+		RETDEC_ENABLE_RETDEC_DECOMPILER
 		RETDEC_ENABLE_AR_EXTRACTORTOOL
 		RETDEC_ENABLE_FILEINFO)
 
