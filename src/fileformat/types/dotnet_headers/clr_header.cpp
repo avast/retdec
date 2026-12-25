@@ -92,7 +92,7 @@ std::uint64_t CLRHeader::getResourcesSize() const
 
 /**
  * Returns the strong name signature address.
- * @return String name signature access.
+ * @return Strong name signature address.
  */
 std::uint64_t CLRHeader::getStrongNameSignatureAddress() const
 {
@@ -101,7 +101,7 @@ std::uint64_t CLRHeader::getStrongNameSignatureAddress() const
 
 /**
  * Returns the strong name signature size.
- * @return String name signature size.
+ * @return Strong name signature size.
  */
 std::uint64_t CLRHeader::getStrongNameSignatureSize() const
 {

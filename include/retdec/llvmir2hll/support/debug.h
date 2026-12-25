@@ -92,7 +92,7 @@
 *
 * Example:
 * @code
-* PRECONDITION_FAILED("statement " << stmt << doesn't exist");
+* PRECONDITION_FAILED("statement " << stmt << " doesn't exist");
 * @endcode
 */
 #define PRECONDITION_FAILED(MSG) \
@@ -121,7 +121,7 @@
 *
 * Example:
 * @code
-* POSTCONDITION_FAILED("statement " << stmt << doesn't exist");
+* POSTCONDITION_FAILED("statement " << stmt << " doesn't exist");
 * @endcode
 */
 #define POSTCONDITION_FAILED(MSG) \
@@ -150,7 +150,7 @@
 *
 * Example:
 * @code
-* INVARIANT_FAILED("statement " << stmt << doesn't exist");
+* INVARIANT_FAILED("statement " << stmt << " doesn't exist");
 * @endcode
 */
 #define INVARIANT_FAILED(MSG) \
@@ -182,7 +182,7 @@
 #define PRECONDITION_FAILED(MSG) static_cast<void>(0)
 #define POSTCONDITION(TEST, MSG) static_cast<void>(0)
 #define POSTCONDITION_NON_NULL(TEST) static_cast<void>(0)
-#define POSTCONDITOON_FAILED(MSG) static_cast<void>(0)
+#define POSTCONDITION_FAILED(MSG) static_cast<void>(0)
 #define INVARIANT(TEST, MSG) static_cast<void>(0)
 #define INVARIANT_NON_NULL(TEST) static_cast<void>(0)
 #define INVARIANT_FAILED(MSG) static_cast<void>(0)
